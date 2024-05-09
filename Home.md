@@ -1,0 +1,1 @@
+This is a research repo for the Fab Game Design group in the Elevate Lab! Follow for updates on our development using the open-source hardware kit [Jacdac](https://microsoft.github.io/jacdac-docs/) and [micro:bit v2](https://www.sparkfun.com/products/17287). 
