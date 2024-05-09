@@ -1,0 +1,4 @@
+Earlier in our research, we tried using the (Jacdac .NET library)[https://github.com/microsoft/jacdac-dotnet] with Unity and then Godot, and found that Unity does not support the version the .NET required for the Jacdac, while Godot had very inconsistent connection with the device. Still aiming to use a game engine, we transitioned to the babylon.js, made for the web using TypeScript. The web-based functionality proved more effective when working with the Jacdac, but we needed to simplify our code in order to debug the particularities of the jacdac-ts library. 
+
+1. To setup for development, have `node` installed, and run `npm install` to install all necessary dependencies. As the code is developed in TypeScript, you will also need to have TypeScript installed in order to edit the files.  
+2. To test the project, run `npm run build` followed by `npm run start`. You will be able to test the project on your browser.
